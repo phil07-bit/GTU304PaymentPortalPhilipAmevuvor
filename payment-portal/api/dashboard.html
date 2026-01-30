@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - School Payment Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>School Payment Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <!-- --- Search Student Section --- -->
+    <div class="card">
+        <h3>Search Student</h3>
+        <input type="text" id="searchStudentID" placeholder="Enter Student ID">
+        <button onclick="searchStudent()">Search</button>
+
+        <div id="searchResult"></div>
+    </div>
+
+    <!-- --- Make Payment --- -->
+    <div class="card">
+        <h3>Make Payment</h3>
+        <input type="number" id="paymentAmount" placeholder="Enter amount to pay">
+        <button onclick="makePayment()">Pay Now</button>
+
+        <div id="paymentMessage"></div>
+    </div>
+
+    <!-- --- Transaction History --- -->
+    <div class="card">
+        <h3>Transaction History</h3>
+        <button onclick="loadTransactions()">Load History</button>
+
+        <div id="transactionTable"></div>
+    </div>
+
+    <!-- --- Refund Transaction --- -->
+    <div class="card">
+        <h3>Refund Payment</h3>
+        <input type="number" id="refundID" placeholder="Enter Transaction ID">
+        <button class="btn-danger" onclick="refundPayment()">Process Refund</button>
+
+        <div id="refundMessage"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
